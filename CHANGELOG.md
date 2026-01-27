@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.1](https://github.com/kalosisz/test1/compare/v1.0.0...v1.0.1) (2026-01-27)
+
+
+### Tests
+
+* hello world test3 ([dc87670](https://github.com/kalosisz/test1/commit/dc87670649a9a00ac3f47e071bdce7b1770e5fcb))
+
+
+### Chores
+
+* dependency update ([2636171](https://github.com/kalosisz/test1/commit/2636171f2176993580d045a9d9c30727a1c4e967))
+
 ## 1.0.0 (2026-01-27)
 
 
