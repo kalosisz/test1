@@ -1,4 +1,4 @@
 {
   "$schema": "https://github.com/googleapis/release-please/blob/v17.2.0/schemas/manifest.json",
-  ".": "1.0.0"
+  ".": "1.0.1"
 }
